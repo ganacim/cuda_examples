@@ -1,7 +1,7 @@
-#include <bits/stdc++.h>
+#ifndef _KERNEL_H__
+#define _KERNEL_H__
 
-#ifndef _KERNEL_H_
-#define _KERNEL_H_
+#include <vector>
 
 void kernel_wrapper(std::vector<float> &v);
 void cpu_only(std::vector<float> &v);

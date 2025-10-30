@@ -2,8 +2,11 @@
 #include "timer.h"
 #include "gen.h"
 
-#include <bits/stdc++.h>
 #include <stdio.h>
+#include <algorithm>
+#include <random>
+#include <iostream>
+#include <vector>
 
 typedef std::mt19937 RNG;  // Mersenne Twister with a popular choice of parameters
 

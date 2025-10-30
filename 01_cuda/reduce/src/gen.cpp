@@ -1,6 +1,9 @@
-#include <bits/stdc++.h>
-
+#include <vector>
+#include <random>
+#include <algorithm>
 using namespace std;
+
+
 
 typedef std::mt19937 RNG;  // Mersenne Twister with a popular choice of parameters
 
